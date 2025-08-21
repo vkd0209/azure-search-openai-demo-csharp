@@ -31,6 +31,7 @@ resource account 'Microsoft.CognitiveServices/accounts@2023-05-01' = {
   }
   properties: {
     customSubDomainName: customSubDomainName
+    restore: true
     publicNetworkAccess: publicNetworkAccess
     networkAcls: networkAcls
     disableLocalAuth: true
